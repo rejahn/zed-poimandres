@@ -1,0 +1,7 @@
+id = "poimandres"
+name = "Poimandres"
+version = "0.1.0"
+schema_version = 2
+authors = ["Renan Jahn <renan.jahn@proton.me>"]
+description = "Poimandres Theme"
+repository = "https://github.com/rejahn/zed-poimandres"
